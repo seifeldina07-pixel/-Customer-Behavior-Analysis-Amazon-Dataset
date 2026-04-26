@@ -1,0 +1,111 @@
+🧠 1. Executive Summary
+This project presents a comprehensive analysis of customer purchasing behavior using a dataset of 4,097 Amazon transactions.
+The objective is to uncover actionable insights related to:
+Customer purchasing patterns
+Product performance across categories
+Order status impact (Completed, Returned, Cancelled)
+Revenue distribution across cities and categories
+The analysis aims to support data-driven decision-making to improve revenue, reduce losses, and enhance customer experience.
+🧹 2. Data Quality & Preparation
+The dataset was carefully inspected and prepared for analysis:
+No missing values detected
+No duplicate or inconsistent records found
+No invalid values in:
+Discount
+Unit Price
+Quantity
+Shipping Cost
+Additional feature engineering:
+Extracted Year and Month from Invoice Date
+👉 Final dataset is clean and suitable for analysis.
+📊 3. General Customer & Product Insights
+🔹 Top-Selling Products
+Running Shoes → 294 orders
+Desk Lamp → 290 orders
+T-Shirt → 286 orders
+👉 These products dominate customer demand.
+🔹 Payment Behavior
+Most used payment method: Debit Card
+👉 Indicates customer preference for direct banking payments.
+✅ 4. Completed Orders Analysis
+📌 Key Findings:
+Most delivered product: Pen Set
+Top city: Giza
+Top state: Giza
+Peak year: 2025
+Most common quantity ordered: 4 units
+💰 Revenue Performance:
+Total Revenue (Completed Orders) = 580,937.95
+Top Revenue Cities:
+Luxor → 64,497
+Alexandria → 64,003
+Cairo → 63,243
+Giza → 62,791
+Revenue by Category:
+Electronics → 188,345
+Home → 162,232
+Fashion → 155,778
+Stationery → 74,580
+👉 Electronics is the highest revenue-generating category.
+🔁 5. Returned Orders Analysis
+📌 Key Findings:
+Most returned product: T-Shirt
+Top city: Giza
+Peak year: 2025
+Most common returned quantity: 4 units
+💰 Financial Impact:
+Total Returned Value = 544,565.53
+Top Cities (Returns):
+Cairo → 73,265
+Giza → 66,927
+👉 Return rates are significantly high, indicating potential product or expectation issues.
+❌ 6. Cancelled Orders Analysis
+📌 Key Findings:
+Most cancelled product: Air Fryer
+Top city: Giza
+Peak year: 2023
+Most common cancelled quantity: 2 units
+💰 Financial Impact:
+Total Cancelled Value = 606,167.43
+Top Cancellation City:
+Giza → 84,899
+👉 Cancellations represent a major loss of potential revenue.
+🔥 7. Key Business Insights
+🚨 1. Revenue Loss Concern
+Cancelled Orders (606K) > Completed Revenue (580K)
+👉 This indicates a serious business efficiency issue.
+📍 2. Geographic Concentration
+Giza dominates:
+Orders
+Returns
+Cancellations
+👉 Requires targeted investigation and strategy.
+📦 3. Product Quality Issues
+T-Shirt → Highest returns
+Air Fryer → Highest cancellations
+👉 Suggests issues with quality, description, or customer expectations.
+📊 4. Strongest Revenue Driver
+Electronics category dominates total revenue
+👉 Key focus area for growth and marketing.
+🚀 8. Recommendations
+🎯 Marketing Strategy
+Focus campaigns on:
+Giza
+Cairo
+Luxor
+📦 Product Optimization
+Investigate high-return products:
+T-Shirt
+Air Fryer
+💳 Customer Experience
+Improve:
+Checkout process
+Delivery speed
+Product descriptions
+📈 Business Growth
+Expand investment in:
+Electronics category (highest ROI)
+🧾 9. Conclusion
+This analysis highlights a critical imbalance in business performance where cancellations and returns significantly impact profitability.
+
+By improving product quality, optimizing customer experience, and focusing on high-performing cities and categories, the business can significantly increase revenue and operational efficiency.
